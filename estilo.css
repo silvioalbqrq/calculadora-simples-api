@@ -130,6 +130,20 @@ input[readonly] { background: #f8fafc; color: var(--suave); }
 .aliquotas summary::marker { color: var(--marca); }
 .aliquotas .campos { margin: 14px 0 10px; }
 .aliquotas .ajuda { margin: 0 0 12px; }
+.aliquotas .tabela { margin-top: 12px; }
+.reparticao-faixa { margin: 14px 0 0; font-weight: 700; color: var(--texto); }
+.tabela .centro { text-align: center; }
+.tabela .pastilha {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: var(--marca-claro);
+  color: var(--marca);
+  font-size: .76rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
 
 /* Itens */
 .itens-topo { display: flex; align-items: center; justify-content: space-between; margin: 4px 0 10px; font-size: .82rem; font-weight: 700; color: #34445c; }
